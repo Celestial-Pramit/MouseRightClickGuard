@@ -1,0 +1,10 @@
+Mouse Right-Click Guard
+Example / observed diagnostic log
+
+This is the real event sequence previously observed during testing. It is
+included as an example and should not be treated as a reproducible result
+for every mouse or every faulty click.
+
+LEFT UP
+RIGHT DOWN -- BLOCKED
+RIGHT UP -- BLOCKED

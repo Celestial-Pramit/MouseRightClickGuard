@@ -1,0 +1,21 @@
+## Build output
+bin/
+obj/
+publish/
+
+## Visual Studio and user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider and VS Code
+.idea/
+.vscode/
+
+## Test and OS files
+TestResults/
+*.log
+Thumbs.db
+Desktop.ini
